@@ -9,7 +9,11 @@
     "dev:legacy": "tsx watch src/legacy-orders/server.ts",
     "start:legacy": "tsx src/legacy-orders/server.ts",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "seed:tickets": "tsx scripts/generate-tickets.ts",
+    "dev:helpdesk": "tsx watch src/helpdesk/server.ts",
+    "start:helpdesk": "tsx src/helpdesk/server.ts",
+    "simulate": "tsx scripts/simulate-tickets.ts"
   },
   "dependencies": {
     "dotenv": "^16.4.5",
